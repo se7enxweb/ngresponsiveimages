@@ -91,3 +91,5 @@ This will output next html for **imagefull** alias:
 ## Author ##
 
 Netgen & Mario Ivančić
+
+**Official status:** Officially Approved for Exponential 6.
