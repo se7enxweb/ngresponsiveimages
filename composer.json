@@ -1,6 +1,6 @@
 {
-    "name": "netgen/ngresponsiveimages",
-    "description": "eZ Publish 4 extension that eases creation and usage of responsive images by leveraging eZ Publish image aliases",
+    "name": "se7enxweb/ngresponsiveimages",
+    "description": "Makes responsive images in Exponential easy by building on its image aliases.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
